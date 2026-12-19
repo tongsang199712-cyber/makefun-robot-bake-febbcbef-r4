@@ -7,6 +7,8 @@
 Entry for the make.fun bounty **"One Image: A Friendly Robot Trying to Bake Bread"**
 (`u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef`).
 
+Bounty page: https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef
+
 ## The picture
 
 A tiny, earnest kitchen robot — round, white, wearing a slightly crooked chef
